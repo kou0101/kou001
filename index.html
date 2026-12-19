@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c1c">
+  <title>STAR DEFENDER | 宇宙シューティング</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="STAR DEFENDER ホーム"><span class="brand-mark">✦</span> STAR<span>DEFENDER</span></a>
+      <span class="header-tag"><span class="status-dot"></span> READY FOR LAUNCH</span>
+    </header>
+
+    <main class="layout">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span></span> ARCADE GAME / 01</p>
+        <h1 id="page-title">宇宙を守れ。<br><em>星を撃ち抜け。</em></h1>
+        <p class="description">迫りくる敵を撃ち落とし、ハイスコアを目指そう。小さな機体に、大きなミッションを。</p>
+        <div class="instruction-card">
+          <div class="card-heading"><span>FLIGHT MANUAL</span><span>操作方法</span></div>
+          <div class="instruction"><span class="key-group"><kbd>←</kbd><kbd>→</kbd></span><div><strong>左右に移動</strong><small>A / D キーでも操作できます</small></div></div>
+          <div class="instruction"><span class="auto-icon">✦</span><div><strong>ショットは自動発射</strong><small>敵の攻撃をよけながら進もう</small></div></div>
+          <div class="instruction"><span class="key-group"><kbd>P</kbd></span><div><strong>一時停止</strong><small>もう一度押すと再開します</small></div></div>
+        </div>
+        <div class="side-note"><span>✳</span> スマートフォンでは画面下のボタンで移動</div>
+      </section>
+
+      <section class="game-section" aria-label="シューティングゲーム">
+        <div class="game-frame">
+          <div class="game-topbar">
+            <div class="game-title"><span class="tiny-star">✦</span><span>STAR DEFENDER<small>SPACE ARCADE</small></span></div>
+            <div class="topbar-right"><span>SECTOR 01</span><span class="signal">▂▄▆</span></div>
+          </div>
+          <div class="game-area">
+            <canvas id="game" width="640" height="700" aria-label="ゲーム画面"></canvas>
+            <div class="hud" aria-hidden="true">
+              <div><span>SCORE</span><strong id="score">000000</strong></div>
+              <div class="hud-center"><span>WAVE</span><strong id="wave">01</strong></div>
+              <div class="hud-right"><span>SHIELD</span><strong id="lives">♥ ♥ ♥</strong></div>
+            </div>
+            <div class="overlay" id="overlay">
+              <div class="overlay-content">
+                <div class="orbit-icon"><span>✦</span></div>
+                <p class="overlay-kicker" id="overlay-kicker">YOUR MISSION STARTS HERE</p>
+                <h2 id="overlay-title">READY?</h2>
+                <p id="overlay-message">敵を倒して、宇宙を守ろう。</p>
+                <button class="primary-button" id="start-button" type="button">ゲームスタート <span>→</span></button>
+                <p class="overlay-hint">移動 <b>← →</b> / <b>A D</b>　・　ショットは自動</p>
+              </div>
+            </div>
+          </div>
+          <div class="game-footer"><span><span class="status-dot"></span> SYSTEM ONLINE</span><span>HIGH SCORE <b id="high-score">000000</b></span></div>
+        </div>
+        <div class="touch-controls" aria-label="移動ボタン">
+          <button id="left-button" type="button" aria-label="左に移動">←</button>
+          <span>MOVE YOUR SHIP</span>
+          <button id="right-button" type="button" aria-label="右に移動">→</button>
+        </div>
+        <p class="game-caption"><span>✦</span> GOOD LUCK, PILOT. <span>✦</span></p>
+      </section>
+    </main>
+    <footer>© STAR DEFENDER <span>MADE FOR THE CURIOUS EXPLORER</span></footer>
+  </div>
+  <p class="sr-only" id="announcer" aria-live="polite"></p>
+</body>
+</html>
